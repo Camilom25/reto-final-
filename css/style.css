@@ -1,0 +1,88 @@
+body{  
+     font-family: 'Times New Roman', Times, serif;
+     margin: 0;
+     padding: 0;
+     background-color: rgba(0, 0, 255, 0.233);
+     color: rgba(248, 5, 5, 0.959);
+
+}
+
+header{
+    background-color: darkblue;
+    color: aqua;
+    text-align: center;
+    padding: 30px 0;
+}
+main{
+    margin: 20px ;
+
+}
+.producto{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+.product{
+    background-color: rgb(170, 238, 238);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    width: 90%;
+    max-width: 300px;
+
+
+}
+.product img{
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.product h2{
+    font-size: 40px;
+    margin: 10px 0;
+
+}
+
+
+.product p{
+    font-size: 30px;
+    margin: 10px 0;
+    color: azure;
+
+
+
+}
+.product button{
+    padding: 10px 15px;
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: green;
+
+}
+.product img{
+    transition: transform 0.3s easy-in-out;
+
+
+
+
+}
+.product button:hover{
+    background-color: azure;
+    transform: scale(1.05);
+
+}
+
+.product button:active{
+    transform: scale(0.98);
+
+
+
+}
